@@ -1,0 +1,7 @@
+Host ssh.yourdomain.xyz
+    ProxyCommand C:\cloudflared.exe access ssh --hostname %h
+    User ubuntu
+    IdentityFile ~/.ssh/id_ed25519
+    StrictHostKeyChecking no
+    ServerAliveInterval 15
+    ServerAliveCountMax 3   
