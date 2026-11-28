@@ -1,3 +1,5 @@
+Search powered by [Brave Search API](https://brave.com/search/api/)
+
 # Trifecta
 
 5-cipher anonymous pipe. Zero open ports. Self-healing. 30-minute rebuild.
